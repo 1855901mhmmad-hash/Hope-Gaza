@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.clear {
+    clear: both;
+}
+
+.contanert {
+    width: 80%;
+    margin: auto;
+    color: red;
+}
+
+.header {
+    position: fixed;
+    z-index: 10;
+    width: 100%;
+}
+
+.navbar-brand {
+    margin-left: 70px;
+    color: skyblue;
+}
+
+.navbar-nav {
+    margin-left: 800px;
+}
+
+
+.navbar-nav a {
+    color: skyblue;
+    margin: 0px 12px 0px 12px;
+}
+
+.home {
+    background-image: url(img/Home.png );
+    height:100VH;
+    background-size: cover;
+    position: relative;
+}
+
+
+
+.home-contat {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.home h2 {
+    color: rgba(247, 247, 247, 0.945);
+    font-size: 80px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+
+.home p {
+    margin-top: 4px;
+    color: rgba(241, 132, 43, 0.945);
+    font-size: 22px;
+    font-weight: 400;
+    text-align:center;
+}
+
+
+
+.services .card{
+    box-shadow: 0px 0px 3px 2px gray;
+    padding: 8px;
+}
+
+.mg{
+    margin-top: 30px;
+}
+
+.services .card:hover{
+    background-color: rgba(25, 245, 245, 0.61);
+}
+
+
+.services .card .img{
+    background-color: rgba(29, 201, 14, 0.253);
+    box-shadow: 0px 0px 10px 2px rgba(34, 71, 194, 0.377);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 8px;
+    padding: 16px;
+  
+}
+
+.services .card .img img{
+    width: 100%;
+    height: 100%;
+}
+.clear{
+    clear: both;
+}
+.protpflio .titel{
+    margin-top:  40px;
+}
+
+.protoflio-item{
+    float: left;
+    width: 30%;
+}
+
+
+.protoflio-item img{
+    width: 100%;
+    height: 100%;
+}
+
+.portfolio-item {
+    position: relative;
+}
+
+.portfolio-hover {
+    position: absolute;
+    background: rgba(9, 202, 216, 0.356); 
+    opacity: 0;
+    transition: 0.5s ease-in-out;
+    width: 100%;
+    height: 100%;
+}
+
+.portfolio-item:hover .portfolio-hover {
+    opacity: 1;
+}
+
+footer {
+    font-size: 0.95rem;
+}
+
+footer h5 {
+    letter-spacing: 1px;
+}
+
+/* تحسين شكل أيقونات التواصل الاجتماعي */
+footer .fab {
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+
+footer .fab:hover {
+    color: #0d6efd !important; /* لون أزرق عند التمرير */
+}
+
+/* تنسيق حقل الإدخال */
+footer .form-control {
+    background-color: #2b2f33;
+    border: 1px solid #444;
+    color: white;
+}
+
+footer .form-control:focus {
+    background-color: #4d4f55;
+    color: white;
+    border-color: #0d6efd;
+    box-shadow: none;
+}
+
